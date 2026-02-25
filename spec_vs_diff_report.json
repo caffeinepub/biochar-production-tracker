@@ -1,0 +1,18 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-25T07:32:04.685Z",
+  "summary": "The diff implements REQ-1 by replacing live camera capture inputs with standard file upload inputs across all five specified form pages. The 'capture' attribute is removed and explicit MIME types are used instead of the wildcard 'image/*'. Existing upload logic (file-to-blob conversion, preview, submission) is preserved. No hallucinated features beyond scope were detected.",
+  "missing_requirements": [],
+  "hallucinated_features": [],
+  "confidence": 0.92,
+  "changed_files": [
+    "frontend-file-summaries.txt",
+    "frontend/src/pages/BiocharAshMeasurementsFormPage.tsx",
+    "frontend/src/pages/MixingBiocharManureFormPage.tsx",
+    "frontend/src/pages/MoistureMeterReadingFormPage.tsx",
+    "frontend/src/pages/TemperatureReadingsFormPage.tsx",
+    "frontend/src/pages/WeightMeasurementsFormPage.tsx",
+    "project_state.json"
+  ]
+}

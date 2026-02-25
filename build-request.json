@@ -1,0 +1,41 @@
+{
+  "kind": "build_request",
+  "title": "Replace live camera capture with local file upload for all image inputs",
+  "projectName": "Biochar MidTech App",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Replace all image input fields that use live camera capture (e.g., accept='image/*' with capture attribute) with standard file upload inputs that allow users to select any image file from their local machine. Remove any 'capture' attribute from image input elements across all form pages: MoistureMeterReadingFormPage, TemperatureReadingsFormPage, WeightMeasurementsFormPage, BiocharAshMeasurementsFormPage, and MixingBiocharManureFormPage.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "make all the images i take live not png i can upload from my local machine"
+        ]
+      },
+      "acceptanceCriteria": [
+        "No image input field has the 'capture' attribute set.",
+        "All image inputs accept common image file types (JPEG, PNG, WEBP, etc.) from the local filesystem.",
+        "Users can browse and select images from their device's file system on all form pages that previously used live camera capture.",
+        "Existing upload logic (file-to-blob conversion, preview, submission) continues to work correctly with locally selected files.",
+        "No regression in form submission or Google Sheets sync functionality."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not change the backend data model or blob storage logic.",
+    "Do not modify files under frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, or frontend/src/components/ui."
+  ],
+  "nonGoals": [
+    "Adding video upload support.",
+    "Changing the Google Sheets sync behavior.",
+    "Modifying any backend canister logic."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

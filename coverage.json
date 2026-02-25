@@ -1,0 +1,49 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-25T07:32:04.687Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 1,
+    "implemented": 1,
+    "items": [
+      {
+        "id": "REQ-1",
+        "summary": "Replace all image input fields that use live camera capture (e.g., accept='image/*' with capture attribute) with standard file upload inputs that allow users to select any image file from their local machine. Remove any 'capture' attribute from image input elements across all form pages: MoistureMeterReadingFormPage, TemperatureReadingsFormPage, WeightMeasurementsFormPage, BiocharAshMeasurementsFormPage, and MixingBiocharManureFormPage.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/MoistureMeterReadingFormPage.tsx",
+          "frontend/src/pages/TemperatureReadingsFormPage.tsx",
+          "frontend/src/pages/WeightMeasurementsFormPage.tsx",
+          "frontend/src/pages/BiocharAshMeasurementsFormPage.tsx",
+          "frontend/src/pages/MixingBiocharManureFormPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/MoistureMeterReadingFormPage.tsx",
+          "frontend/src/pages/TemperatureReadingsFormPage.tsx",
+          "frontend/src/pages/WeightMeasurementsFormPage.tsx",
+          "frontend/src/pages/BiocharAshMeasurementsFormPage.tsx",
+          "frontend/src/pages/MixingBiocharManureFormPage.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/pages/BiocharAshMeasurementsFormPage.tsx",
+    "frontend/src/pages/MixingBiocharManureFormPage.tsx",
+    "frontend/src/pages/MoistureMeterReadingFormPage.tsx",
+    "frontend/src/pages/TemperatureReadingsFormPage.tsx",
+    "frontend/src/pages/WeightMeasurementsFormPage.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

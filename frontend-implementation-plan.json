@@ -1,0 +1,45 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Replace live camera capture with local file upload for all image inputs",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Replace all live camera capture image inputs with standard local file upload inputs across all form pages",
+      "acceptanceCriteria": [
+        "No image input field has the 'capture' attribute set.",
+        "All image inputs accept common image file types (JPEG, PNG, WEBP, etc.) from the local filesystem.",
+        "Users can browse and select images from their device's file system on all form pages that previously used live camera capture.",
+        "Existing upload logic (file-to-blob conversion, preview, submission) continues to work correctly with locally selected files.",
+        "No regression in form submission or Google Sheets sync functionality."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/MoistureMeterReadingFormPage.tsx",
+          "operation": "modify",
+          "description": "Remove the 'capture' attribute from all image input elements. Ensure the accept attribute includes 'image/jpeg,image/png,image/webp' or 'image/*' to allow users to select any image file from their local filesystem. Verify that existing file-to-blob conversion, preview rendering, and form submission logic continues to work correctly with locally selected files."
+        },
+        {
+          "path": "frontend/src/pages/TemperatureReadingsFormPage.tsx",
+          "operation": "modify",
+          "description": "Remove the 'capture' attribute from all image input elements. Ensure the accept attribute includes 'image/jpeg,image/png,image/webp' or 'image/*' to allow users to select any image file from their local filesystem. Verify that existing file-to-blob conversion, preview rendering, and dynamic add/remove temperature reading functionality continues to work correctly with locally selected files."
+        },
+        {
+          "path": "frontend/src/pages/WeightMeasurementsFormPage.tsx",
+          "operation": "modify",
+          "description": "Remove the 'capture' attribute from all image input elements across the three sequential weight measurement steps. Ensure the accept attribute includes 'image/jpeg,image/png,image/webp' or 'image/*' to allow users to select any image file from their local filesystem. Verify that existing file-to-blob conversion, preview rendering, multi-step navigation, and form submission logic continues to work correctly with locally selected files."
+        },
+        {
+          "path": "frontend/src/pages/BiocharAshMeasurementsFormPage.tsx",
+          "operation": "modify",
+          "description": "Remove the 'capture' attribute from all image input elements in both the biochar and ash measurement steps. Ensure the accept attribute includes 'image/jpeg,image/png,image/webp' or 'image/*' to allow users to select any image file from their local filesystem. Verify that existing file-to-blob conversion, preview rendering, calculation logic, and form submission functionality continues to work correctly with locally selected files."
+        },
+        {
+          "path": "frontend/src/pages/MixingBiocharManureFormPage.tsx",
+          "operation": "modify",
+          "description": "Remove the 'capture' attribute from the image and video input elements. Ensure the image input accept attribute includes 'image/jpeg,image/png,image/webp' or 'image/*' to allow users to select any image file from their local filesystem. Verify that existing file-to-blob conversion for both photo and video, preview rendering, and final production cycle submission and Google Sheets sync logic continues to work correctly with locally selected files."
+        }
+      ]
+    }
+  ]
+}

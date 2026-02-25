@@ -1,0 +1,22 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, now including a /settings route for the new SettingsPage alongside all existing routes.",
+  "frontend/src/components/Layout.tsx": "Reusable layout with header branding (renamed to Biochar MidTech App), navigation links for Home and Settings, main content area, and footer with attribution.",
+  "frontend/src/pages/HomePage.tsx": "Landing page displaying two primary navigation cards for Biomass Sourcing and Biochar Production, plus a link to production history.",
+  "frontend/src/pages/BiomassSourcingListPage.tsx": "List view displaying all biomass sourcing records with farmer details, contact info, geolocation, and acreage, with option to create new records.",
+  "frontend/src/pages/BiomassSourcingFormPage.tsx": "Form page for creating biomass sourcing records; after successful creation it asynchronously calls syncBiomassSourcing to append the record to Google Sheets without blocking navigation.",
+  "frontend/src/pages/BiocharProductionPage.tsx": "Main biochar production workflow page displaying five sequential production stages with status indicators and enforced sequential access.",
+  "frontend/src/pages/MoistureMeterReadingFormPage.tsx": "Multi-step form for capturing 20 moisture meter photo-reading pairs; image inputs now use explicit MIME types (JPEG/PNG/WEBP) instead of `image/*` wildcard to prevent mobile browsers from defaulting to camera capture, with updated UI labels saying \"Upload from device\".",
+  "frontend/src/pages/WeightMeasurementsFormPage.tsx": "Three-step form for recording machine weight measurements with image uploads; image inputs now use explicit MIME types and \"Upload from device\" labels to ensure local file selection on all devices.",
+  "frontend/src/pages/TemperatureReadingsFormPage.tsx": "Dynamic form allowing unlimited temperature readings with photo uploads; image inputs now use explicit MIME types and updated labels to ensure local file picker opens instead of camera on mobile devices.",
+  "frontend/src/pages/BiocharAshMeasurementsFormPage.tsx": "Two-step form for final weight measurements with automatic biochar calculation; image inputs now use explicit MIME types and \"Upload from device\" labels to prevent camera capture on mobile.",
+  "frontend/src/pages/MixingBiocharManureFormPage.tsx": "Final production step form with photo and video upload plus final weight entry; photo input now uses explicit image MIME types with \"Upload from device\" label, video input retains `video/*` accept with updated label and Film icon.",
+  "frontend/src/pages/ProductionCycleListPage.tsx": "List view of all completed biochar production cycles with calculated biochar amounts and completion dates.",
+  "frontend/src/pages/ProductionCycleDetailPage.tsx": "Detailed view of a single production cycle showing all measurements, readings, and calculated biochar production.",
+  "frontend/src/components/BiocharCalculationResult.tsx": "Result display component showing calculated biochar production amount with prominent styling.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for all backend operations including biomass sourcing, biochar production cycle CRUD, and new Google Sheets config get/update hooks.",
+  "frontend/src/hooks/useProductionCycle.ts": "Zustand store managing production cycle state with persistence, step completion tracking, and sequential access enforcement.",
+  "frontend/src/index.css": "Global styles with earthy OKLCH color system (greens, browns, neutrals) for agricultural theme in light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration with earthy color palette, Inter font family, and custom design tokens for agricultural aesthetics.",
+  "frontend/src/hooks/useGoogleSheetsSync.ts": "Custom hook providing syncBiomassSourcing and syncProductionCycle functions that fetch config from backend and POST rows to Google Sheets API, showing toast notifications on success/warning/error.",
+  "frontend/src/pages/SettingsPage.tsx": "Settings page with a Google Sheets sync configuration form (Spreadsheet ID + API credentials textarea), setup instructions, and save button that persists config to the backend."
+}

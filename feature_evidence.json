@@ -1,0 +1,29 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-replace-all-image-input-fields-that-use-live-camera-capture-e-g-accept-image-with-capture-attribute-with-standard-file-upload-inputs-that-allow-users-to-select-any-image-file-from-their-local-machine-remove-any-capture-attribute-from-image-input-elements-across-all-form-pages-moisturemeterreadingformpage-temperaturereadingsformpage-weightmeasurementsformpage-biocharashmeasurementsformpage-and-mixingbiocharmanureformpage",
+      "featureTitle": "Replace all image input fields that use live camera capture (e.g., accept='image/*' with capture attribute) with standard file upload inputs that allow users to select any image file from their local machine. Remove any 'capture' attribute from image input elements across all form pages: MoistureMeterReadingFormPage, TemperatureReadingsFormPage, WeightMeasurementsFormPage, BiocharAshMeasurementsFormPage, and MixingBiocharManureFormPage.",
+      "files": [
+        "frontend/src/pages/BiocharAshMeasurementsFormPage.tsx",
+        "frontend/src/pages/MixingBiocharManureFormPage.tsx",
+        "frontend/src/pages/MoistureMeterReadingFormPage.tsx",
+        "frontend/src/pages/TemperatureReadingsFormPage.tsx",
+        "frontend/src/pages/WeightMeasurementsFormPage.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "authorization@4.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
